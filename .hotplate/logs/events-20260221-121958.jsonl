@@ -1,0 +1,8 @@
+{"ts":"2026-02-21T12:19:58.051Z","session":"20260221-121958","kind":"server_start","data":{"port":5500,"host":"0.0.0.0","root":"c:\\Users\\steen\\Documents\\OPQ\\Projects001\\ResponsiveWebsite","https":false,"live_reload":true}}
+{"ts":"2026-02-21T12:19:58.577Z","session":"20260221-121958","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":1}}
+{"ts":"2026-02-21T12:19:58.604Z","session":"20260221-121958","kind":"http_request","data":{"method":"GET","path":"/style.css","status":304,"duration_ms":11}}
+{"ts":"2026-02-21T12:19:58.605Z","session":"20260221-121958","kind":"http_request","data":{"method":"GET","path":"/script.js","status":304,"duration_ms":0}}
+{"ts":"2026-02-21T12:19:58.759Z","session":"20260221-121958","kind":"http_request","data":{"method":"GET","path":"/favicon.ico","status":200,"duration_ms":0}}
+{"ts":"2026-02-21T12:19:58.904Z","session":"20260221-121958","kind":"http_request","data":{"method":"GET","path":"/site.webmanifest","status":200,"duration_ms":0}}
+{"ts":"2026-02-21T12:19:58.920Z","session":"20260221-121958","kind":"ws_connect","data":{"client_id":"c0","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","viewport":[933,553]}}
+{"ts":"2026-02-21T12:20:38.950Z","session":"20260221-121958","kind":"ws_disconnect","data":{"client_id":"c0"}}
