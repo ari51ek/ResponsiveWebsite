@@ -1,6 +1,0 @@
-{"ts":"2026-02-19T13:43:32.726Z","session":"20260219-134332","kind":"server_start","data":{"port":5500,"host":"0.0.0.0","root":"c:\\Users\\steen\\Documents\\OPQ\\Projects001\\ResponsiveWebsite","https":false,"live_reload":true}}
-{"ts":"2026-02-19T13:43:33.242Z","session":"20260219-134332","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":5}}
-{"ts":"2026-02-19T13:43:33.261Z","session":"20260219-134332","kind":"http_request","data":{"method":"GET","path":"/style.css","status":200,"duration_ms":2}}
-{"ts":"2026-02-19T13:43:33.263Z","session":"20260219-134332","kind":"http_request","data":{"method":"GET","path":"/script.js","status":200,"duration_ms":1}}
-{"ts":"2026-02-19T13:43:33.582Z","session":"20260219-134332","kind":"ws_connect","data":{"client_id":"c0","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","viewport":[1051,595]}}
-{"ts":"2026-02-19T13:44:07.200Z","session":"20260219-134332","kind":"ws_disconnect","data":{"client_id":"c0"}}
